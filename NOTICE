@@ -1,0 +1,9 @@
+Erdős 569 Lean research archive
+Copyright 2026 greatmagician8
+
+The independently written SimpleGraph bridge excerpt in this repository is
+licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This repository does not redistribute the upstream plby/lean-proofs source
+files. Attribution and provenance are in ATTRIBUTION.md. The mathematical
+result is due to Stijn Cambie and Andrea Freschi, arXiv:2606.11174v1.

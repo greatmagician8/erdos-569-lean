@@ -1,0 +1,106 @@
+# Upstream file hashes
+
+Upstream: https://github.com/plby/lean-proofs
+Commit: `8822f7ddef30fadbd92e1c6ab4ed897af356af5e`
+
+These are SHA-256 values of the locally inspected sparse checkout. Paths are relative to the upstream repository root.
+
+```text
+4ab1f3d1f6226512edcac404811cdcd574061a99a01f91fc1f421361c21d582c      4579  src/latest/ErdosProblems/Erdos569.lean
+87bbb760e9127b90cdc284411992424c774c16b59731cb2f56ce2417a290f138       930  src/latest/ErdosProblems/Erdos569/Arithmetic.lean
+1394d72cfc7ab1680d4b5d3084fc32898d34e821114201d8ecb25bf122a92c8d      6792  src/latest/ErdosProblems/Erdos569/C4.lean
+1fc1d7be4fa19c7a4821447ff9cca682f25bb3d50570e3f48cbe83b4bcb8e42a      9367  src/latest/ErdosProblems/Erdos569/C4Vertex.lean
+213e3f99923efb17bb2854013b2afdac3fbd650fb33b4987d3833accc7c65d64      5442  src/latest/ErdosProblems/Erdos569/Coloring.lean
+dab4eee97f32c356a611d13eb782f38ec49cdf8422d9890eb0c2c9696b2b366f      3583  src/latest/ErdosProblems/Erdos569/Completion.lean
+d8c6785cf5710797b8b40998460248a2967b662b59fb93a94843321c0520efae      7872  src/latest/ErdosProblems/Erdos569/Cycles.lean
+e41ff5bf49c5cd3686e0b84522e9a7853e4116cc1944aec3c01c1badcf6fa14d      3095  src/latest/ErdosProblems/Erdos569/ExactArithmetic.lean
+785836aebecae93f17734d8b763013c1f65dc1e9eac46de5da54f5a023553d5f       904  src/latest/ErdosProblems/Erdos569/ExactColoring.lean
+bb6d146b25ba4bbf205d76fed3b8107d0cf8473840411fa5d428bdc3fb587858      4574  src/latest/ErdosProblems/Erdos569/ExactNeighborhood.lean
+799be86f646619dee6c4a80210ae8db1f2b75f37e5d359b65ca7da0f55dc2f29      2687  src/latest/ErdosProblems/Erdos569/Partition.lean
+73b8a1707afd75b2fd5c23db461987bdc69b8a3b80ebb6bfdfab5e62041ea6d6      7440  src/latest/ErdosProblems/Erdos569/PathRamsey.lean
+cfda76f827e936c23f82c6ce7a483ec19a5256ee2b22b4e0413c181eb37789ce      5668  src/latest/ErdosProblems/Erdos569/Regions.lean
+15861922ad3d1aa3be9a6cab39627082aa2cb33eb86d970c08e99a1a9a3618ba     15610  src/latest/ErdosProblems/Erdos569/SecondNeighborhood.lean
+648a2627c2103925146dfd17d83f40d358610c9093ea6f43b4869eb34e1c9c59      2996  src/latest/ErdosProblems/Erdos569/Sharpness.lean
+c34ba2b02f62fd1de7359516c999aa268a1acbfde7987add9ba4a785f220acfc      6275  src/latest/ErdosProblems/Erdos569/Triangle.lean
+ac4249629945757bab35c242afdb344d39b9f1536620ceb65f71b1f63f43dad2      1748  src/latest/ErdosProblems/Erdos569/TriangleArithmetic.lean
+f208a75a3140e220289e79040d4dd30eeaa6051f12a31747d4f14e263cf30685     12885  src/latest/ErdosProblems/Erdos569/TriangleIndependent.lean
+5663cfc258027693c3479ab96199b7c9fa8c243fd5e942a76cccd9d129513957     15074  src/latest/ErdosProblems/Erdos569/TriangleIndependentTwo.lean
+fcd76b6a7a309c56928f16b4bf5077c965eef24a7dbd976c2fff4457d31bdb56      1771  src/latest/ErdosProblems/Erdos569/TriangleTargets.lean
+0b0161d2884fff524f32006e2bc51eda53784a13e825e1070089ebc4c2ac39a9     74842  src/latest/ErdosProblems/Erdos570.lean
+b6c28393464aec515f83e83852c3aa3e804a1793d28b56db59625ab7302e3c0f      9011  src/latest/ErdosProblems/Erdos570/Averaging.lean
+bec4c86a4d2e6f2dbe4abebec17fbc1eadb95702405e4ddc16518794165885b5     28651  src/latest/ErdosProblems/Erdos570/BondyChvatal.lean
+7120960ab56ec7f7ff8b4e227c12c1f505d560ae9127d6b35add03af62123cbd      9615  src/latest/ErdosProblems/Erdos570/C4Vertex.lean
+1e1cdca571d45d50744889652444aa4ff9e8c029d8426b5d62da6675a13585e2      9174  src/latest/ErdosProblems/Erdos570/CoarseCycle.lean
+eb53703be6d9e2e8c78bdc1f84928d7d095c3714c5f765f2fc59197049480320      7262  src/latest/ErdosProblems/Erdos570/Coloring.lean
+af400682c90dcd5a585749f2708784b84bf39ac92cf6b1b7551157a0a3f2e013     12219  src/latest/ErdosProblems/Erdos570/Components.lean
+6f58b8d0e9e4531b514be839c769f3f7e4666ed364b6b9fc0e8e0e09fccb79dc      2344  src/latest/ErdosProblems/Erdos570/CycleCliqueArithmetic.lean
+2d8f119f0b60396a3a3bded0f5521441c6a8c55c0bca91164a04e78e1f619f1f      5738  src/latest/ErdosProblems/Erdos570/CycleCliqueBFSOrder.lean
+5848e2548097323d84794c444916a4e9205aa27f582bdd14e22d37e80ccf33dc      5162  src/latest/ErdosProblems/Erdos570/CycleCliqueBFSTree.lean
+c56977852647cae7ecafef9ae5da4d856b759b9855a086f23990b04d986e1881      9954  src/latest/ErdosProblems/Erdos570/CycleCliqueCycle.lean
+8bb146577a7e0cf764ac6f9bfa47d7ee8c0813a94f9dbeea9e82623677c21a41      5775  src/latest/ErdosProblems/Erdos570/CycleCliqueDense.lean
+871622a0b676e7d25ab2e51a3244441c40a430592c5ad2d88d02f8cdbe13e115      7720  src/latest/ErdosProblems/Erdos570/CycleCliqueExpansion.lean
+a6c5cb93eb724c545b91c6f2f5584cf560b6cbf70a6ea487911c42193bb72587      3605  src/latest/ErdosProblems/Erdos570/CycleCliqueLevelProof.lean
+55ac93d1c9379e84d6b0de8e0935405abec8ffc392b51b8f9897dffd1265ff24      8964  src/latest/ErdosProblems/Erdos570/CycleCliqueLevels.lean
+defb29d563d61d27e956068bcffcd834cfe8addac324eb3c12d4fac5ada4e414      8537  src/latest/ErdosProblems/Erdos570/CycleCliqueMerge.lean
+e807aaf48d3b1fe548e7f85926c4ba4e6b90527aab61fa29fb4e3e9ad229c5ae      5644  src/latest/ErdosProblems/Erdos570/CycleCliqueMonotone.lean
+febaa14ead5dea1c154740c43954ba70c90f315537095c4175527cb0e3455307      7321  src/latest/ErdosProblems/Erdos570/CycleCliqueRamsey.lean
+61b4ac944c5e16c6a15ad13017bf52392a4c14821e7976b6bc6f3a918192e7c6       573  src/latest/ErdosProblems/Erdos570/CycleCode.lean
+2ec0e03afcc2ec100487de45607f451101c365688d73f6baec0f90755c375b5e      7847  src/latest/ErdosProblems/Erdos570/CycleSequence.lean
+5fda6388aa045d760ce509c8d3ccb838dd97f4e2fd2ebfa60a976d9d8d6c86d4      7812  src/latest/ErdosProblems/Erdos570/DegreeTwoPath.lean
+c7c0ea9f1e04a51c1563530acd844235d8bdda166908648a3e1170000de5207c     13247  src/latest/ErdosProblems/Erdos570/DisjointUnion.lean
+a8923e19b9f155b89b77ac4ee710f5f225d6a75921a3c8fd7774bd2f447dc383      8231  src/latest/ErdosProblems/Erdos570/EmbeddingNeighborhood.lean
+104c38dcbf2379ea6d6bbb84269eeccef04a3e70907d33b6fa661ab7d885841a      5370  src/latest/ErdosProblems/Erdos570/EndpointGrowth.lean
+97dc2c452158cfebd753837198ac8c49f31ad7818623cb4b07a5150fe9de8562     21821  src/latest/ErdosProblems/Erdos570/EndpointPath.lean
+67a855446ad7013e24a9aafe3dafc1416ab3cb877f0ec49b3c0b476ee950b612      6850  src/latest/ErdosProblems/Erdos570/EvenEndpointPath.lean
+9cd04579ce84f66a388cc6c3058961a8d77d308ddaa6c507978af12bb291ab6e      2988  src/latest/ErdosProblems/Erdos570/EvenLeafCycle.lean
+100a7d47039beadcf7ff16bb4f757ba6a7a9e1ab78350eb98457eae9063fb31b      1576  src/latest/ErdosProblems/Erdos570/EvenLeafObstruction.lean
+93caa2cb61e5271a60509918154b7b8a37f0faec21346570de66bcd9725bb84d      7542  src/latest/ErdosProblems/Erdos570/EvenSparseLeaf.lean
+b3f283f89049b0434d3c5218fa1561135f90fe759304b03e39bbcf873d88fc10      7514  src/latest/ErdosProblems/Erdos570/EvenSparseLongPath.lean
+9f08b8bb6a804d0a753a9f84c62d168e66efea5d9e8cbeaae8d967f10ebd2192      5689  src/latest/ErdosProblems/Erdos570/FiniteSelection.lean
+2d52a606d954fcb36510bd7c4c2ddebf7ac4e15fb3b4fee54f1bbe75e3b6101d      2378  src/latest/ErdosProblems/Erdos570/Increasing.lean
+4ab0709960186b0e5d22177224b9ee5eee570f46bc0c0de4c45e66cce4407872      7252  src/latest/ErdosProblems/Erdos570/Join.lean
+3deeb492c67bd85850346498ec0ad16a627ebcb988abffe804c6835315a4d356      4521  src/latest/ErdosProblems/Erdos570/LeafCycle.lean
+1a251e8c31ac00b0aae1f04e6f3009af4ad39e36530fba37cc5731e9c64b5ad6      9701  src/latest/ErdosProblems/Erdos570/LeafDeletion.lean
+2db16e6c6e5fa9ffab6e4417dfe82e875fd2a9a93183f72c3ad5add9a69d0c0a      4858  src/latest/ErdosProblems/Erdos570/LeafEmbedding.lean
+6ee5cac63741ae44d7d29393872c754b03e1ea5ecccb3f90cec9e3493d38e8bf     15784  src/latest/ErdosProblems/Erdos570/LeafExtension.lean
+20267c63c84407b000747422bb64a40af5d98cfa0f1d30586149127f48eea228     13328  src/latest/ErdosProblems/Erdos570/LeafObstructionEndgame.lean
+d55d0c875ab856fdc6d0a6ec5027fedeaa5c32b9f96078b4dbf2960b91b977fe      9861  src/latest/ErdosProblems/Erdos570/LeafObstructionSequence.lean
+a5dc04fc576d31e557ac57078a3c30a1a3a8696beb6b8264f4b3fc9dd418ffd6     17036  src/latest/ErdosProblems/Erdos570/Neighborhood.lean
+fb5678ff1bfd2e20e44ff1114ea6d4206c163c4bac8deea547a51af67b9892b5      6936  src/latest/ErdosProblems/Erdos570/OddArithmetic.lean
+b2bb9974fc3122533f8d66cdc6673935341d9351cd9738491feb66b880ef318d      2931  src/latest/ErdosProblems/Erdos570/OddInduction.lean
+7eb7069ecbf10445aa59c977eb02b7eb9883ef1e93470234fb65812bd5ecdd11      6658  src/latest/ErdosProblems/Erdos570/OddMiddle.lean
+bf00e107a3ff9a2f8de93f0dc9623628858d5081d9b876e3439bc965a3711d77     14009  src/latest/ErdosProblems/Erdos570/OddNeighborhoodInduction.lean
+902c806569cb5ff3cb08307151f8c4aa66055e52e40e953ba211765fe88d2c4f      3259  src/latest/ErdosProblems/Erdos570/OddScale.lean
+3347b15308ced6c31e678dc4f8eae621c6d770ca6bf322f97ac5c37a23d238dd      7126  src/latest/ErdosProblems/Erdos570/PathRamsey.lean
+4e7964500746b1e542b94df40580d27ff7df92da99ac4110f9619ab0ffd4b671     18078  src/latest/ErdosProblems/Erdos570/PathSeparator.lean
+5c4f63b9d23a6557c230da339807b3db704da2cb5fe053c0b0ef60cd7b90ca93      2226  src/latest/ErdosProblems/Erdos570/RamseyRegion.lean
+5c09b7657243fbb7ef5b1635cfa268a66cabb647380ffbd03694c38e010fd3bc      3468  src/latest/ErdosProblems/Erdos570/Recode.lean
+a1ed95a56668c84fe8763336a8500c83abf9505a8f171748a0d621fa007b1514      4855  src/latest/ErdosProblems/Erdos570/ShortCycle.lean
+ae32903f17536acf624b991b5da6e69f75f73ee7b6707c48e5699b45331f4f84      6200  src/latest/ErdosProblems/Erdos570/SparseColoring.lean
+5b714dc1dc23d9e94ac65a837c3cfaa58e35dabe1bc442c1d13355e7a043fc8c      8432  src/latest/ErdosProblems/Erdos570/SparseDegree.lean
+171351f5b1275972e426dd02350d48a1ba9197335e47c62277de5835cf181e08      6054  src/latest/ErdosProblems/Erdos570/SparseLeaf.lean
+dcfa76b5f0513be467d5e21250db72dd6c9492528d592b3d1a902577376568b7      7887  src/latest/ErdosProblems/Erdos570/SparseLeafNumeric.lean
+4924230191ff9fd2fa6dbe54a3f01e79bb9f17b003c8e6d0d58fd8e148761add      9297  src/latest/ErdosProblems/Erdos570/SparseLongPath.lean
+0d1b8c5da7dcfcaac312880a170c3309232149390d365c4a2e3267afc48e9355     21022  src/latest/ErdosProblems/Erdos570/SparseStructure.lean
+3d2b2367dc253f8cacb16020641e4c653cf770cf5cdbb525fba76faa77c5e999     12577  src/latest/ErdosProblems/Erdos570/Support.lean
+62c1c92f61b0a520da12e350aa0b4c588f1b117e97a8e0bb84e580051abbc483     25138  src/latest/ErdosProblems/Erdos570/SuspendedCompression.lean
+edd8132e96d586a91ba4743278c4ebe570c38ffb1178d9b27ecbcb83db4a344b     19483  src/latest/ErdosProblems/Erdos570/SuspendedPath.lean
+29bc0315da11edb14e04da81b4b44d5ba935718e5a81a204c640fd78e35d4a1b      8879  src/latest/ErdosProblems/Erdos570/SuspendedReconstruct.lean
+af7da990a6e833323ae24af4cd6252532217bc47539adb691e73a047b51b0092      7187  src/latest/ErdosProblems/Erdos570/TriangleArithmetic.lean
+0d4805bbb7bd37f7ac7fc19b9aa614451a18b58529e97c2e8da717aacb4fcfe2      6683  src/latest/ErdosProblems/Erdos570/TriangleCandidates.lean
+3d4156a4182bab0b8baaf8c32edc1d3b752eb853cb2d09dc9fa67a7b5d3c69c4     22054  src/latest/ErdosProblems/Erdos570/TriangleContraction.lean
+1f65574765c5973d2af210809997430eab5da6014ecae9d1599633d3f0d60ea6      6193  src/latest/ErdosProblems/Erdos570/TriangleCoreExtension.lean
+46618fdf61cf2dc836e2aef88b27fb31f751ee1286940d8d67245caaf9504e9e     12998  src/latest/ErdosProblems/Erdos570/TriangleExtension.lean
+62622e03465b5a4ce298ad66a846a30d144803fa806f9595a62ce0057d3fd264      7092  src/latest/ErdosProblems/Erdos570/TriangleHost.lean
+99aec2c51a8f9dabac42f770c3198fe8a345f95199bc636416bbc6fa97356936     13723  src/latest/ErdosProblems/Erdos570/TriangleIndependent.lean
+1e71f7c495cb066e0f6da3d38688ce12579c9fccddd614bf85bc1d75a826aa0f     15443  src/latest/ErdosProblems/Erdos570/TriangleIndependentTwo.lean
+12a63adfbe7ecbb3da0b665cfa20874c563564ecd292da54f3eed6d83a149490     25511  src/latest/ErdosProblems/Erdos570/TriangleJensen.lean
+0316ba814c6ff539e58aed133a0280866b5552278c0280e809e0c041e6a5bdd8      1744  src/latest/ErdosProblems/Erdos570/TriangleLeaf.lean
+cbdac4f88d28808553189588e095aa6fdc900f514f092b25cbe7c30e0a773bcb      9759  src/latest/ErdosProblems/Erdos570/TriangleMiddle.lean
+9a7857fbfd8a36f1e06150a46d922089cb2631d7fa1d11212d0a2293942db514      8578  src/latest/ErdosProblems/Erdos570/TrianglePermutation.lean
+a613bb2f18f488408ecee8cc890984198fa6c54eebd86d5fe9b942724e4a2492      4334  src/latest/ErdosProblems/Erdos570/TriangleScale.lean
+71d076ed38f050f417fc91c72a6b74318b2e374d595d886fc9d009e9a2a754aa      3979  src/latest/ErdosProblems/Erdos570/TriangleTarget.lean
+aec871c0523ccd36b1455327be90f0b9e1bc83aca77bbbd0956ee0db834d60a5     15949  src/latest/ErdosProblems/Erdos570/TriangleTwoArithmetic.lean
+af30755b7ac61fb13d6c4454fabbbc421f09333590b970c5dc2750c3c1325fe7     15268  src/latest/ErdosProblems/Erdos79/Core.lean
+5e191a282cf403a10afc99065915a72ff832113cb46f5de1c3c7933d9716d75e     14633  src/latest/Util/Ramsey.lean
+```
